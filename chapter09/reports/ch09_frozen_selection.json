@@ -1,0 +1,13 @@
+{
+  "selected_model": "Random Forest",
+  "criterion": "lowest Train CV MAE among non-baseline candidates",
+  "features": [
+    "order_month",
+    "order_dayofweek",
+    "age",
+    "payment_method",
+    "gender",
+    "city"
+  ],
+  "test_used_for_selection": false
+}

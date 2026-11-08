@@ -1,0 +1,36 @@
+{
+  "features": [
+    "order_month",
+    "order_dayofweek",
+    "age",
+    "payment_method",
+    "gender",
+    "city"
+  ],
+  "forbidden": [
+    "avg_unit_price",
+    "customer_id",
+    "item_count",
+    "line_total",
+    "order_id",
+    "order_status",
+    "order_total",
+    "product_id",
+    "quantity",
+    "total_quantity",
+    "unit_price"
+  ],
+  "test_size_by_unique_days": 0.2,
+  "cv": "TimeSeriesSplit(n_splits=5)",
+  "selection_rule": "minimum Train CV MAE among non-baseline candidates",
+  "final_evaluation": [
+    "Baseline Mean",
+    "Frozen Selected Model"
+  ],
+  "random_state": 42,
+  "random_forest": {
+    "n_estimators": 300,
+    "min_samples_leaf": 5
+  },
+  "post_test_tuning": false
+}

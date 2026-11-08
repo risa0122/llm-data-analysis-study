@@ -1,0 +1,6 @@
+확인,결과
+입력 원본 체크섬 보존,4개 모두 일치
+분할·Feature Audit·CV·최종 지표·Validation,Notebook과 스크립트 일치
+예측값 및 잔차,수치 허용오차 내 일치
+Train CV Selected Model,Random Forest
+Final Validation,6개 모두 PASS
