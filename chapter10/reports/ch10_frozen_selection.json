@@ -1,0 +1,7 @@
+{
+  "model": "Logistic Regression",
+  "threshold": 0.6,
+  "selected_on": "validation",
+  "test_used_for_selection": false,
+  "protocol_sha256": "ff915c9df59216922f2839ed2d6a7c847c154510330fe8917f82d50296165d57"
+}

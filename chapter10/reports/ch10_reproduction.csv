@@ -1,0 +1,7 @@
+확인,결과
+입력 원본 보존,4개 체크섬 일치
+타깃·병합·품질·분할·Feature Audit,Notebook / Script 일치
+Validation 모델·Threshold 선택,Notebook / Script 일치
+Final Test 지표·혼동행렬·예측값,Notebook / Script 일치
+선택 고정 기록,Test 평가·재실행 전후 동일
+자동 Validation,7개 모두 PASS
