@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-28",
+  "python": "3.12.14",
+  "pandas": "3.0.5",
+  "sklearn": "1.9.1",
+  "xgboost": "3.1.3",
+  "source": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?startPeriod=2016-03-01&endPeriod=2019-12-31&format=csvdata",
+  "source_sha256": "4b212eeab4e12ee4b1b7c5e7b7549bb385ebc79c87b0c3821fd3bf1ffc8280bb",
+  "train_rows": 750482,
+  "test_rows": 705235,
+  "train_months": 12,
+  "test_months": 12,
+  "train_rate_unique": 1,
+  "test_rate_unique": 2,
+  "cohorts": [
+    {
+      "outcome_year": 2018,
+      "baseline_n": 63487,
+      "observed_n": 63486,
+      "unknown_n": 1,
+      "events": 9924
+    },
+    {
+      "outcome_year": 2019,
+      "baseline_n": 59833,
+      "observed_n": 59831,
+      "unknown_n": 2,
+      "events": 6746
+    }
+  ],
+  "validation_checks": {
+    "source_hashes": true,
+    "unique_id_month": true,
+    "annual_events_reconciled": true,
+    "prior_monthly_counts_match": true,
+    "rate_not_future": true,
+    "same_populations": true,
+    "rate_counterfactual_invariant": true
+  },
+  "limitation": "constant training policy rate; no learnable rate response; same 2019 outcomes already inspected; retrospective regional attributes"
+}

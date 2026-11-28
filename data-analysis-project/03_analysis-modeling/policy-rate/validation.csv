@@ -1,0 +1,11 @@
+check,value,status
+LogisticRegression M2 matches previous AP,0.0,PASS
+RandomForest M2 matches previous AP,0.0,PASS
+XGBoost M2 matches previous AP,0.0,PASS
+source_hashes,True,PASS
+unique_id_month,True,PASS
+annual_events_reconciled,True,PASS
+prior_monthly_counts_match,True,PASS
+rate_not_future,True,PASS
+same_populations,True,PASS
+rate_counterfactual_invariant,True,PASS

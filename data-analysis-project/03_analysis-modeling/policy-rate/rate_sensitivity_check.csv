@@ -1,0 +1,4 @@
+algorithm,training_rate_unique,test_rate_unique,counterfactual_max_probability_delta,M3_vs_M2_max_probability_delta
+LogisticRegression,1,2,2.220446049250313e-16,1.6653345369377348e-14
+RandomForest,1,2,1.6653345369377348e-16,0.13930291222745955
+XGBoost,1,2,0.0,0.0
